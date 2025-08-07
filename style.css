@@ -1,0 +1,49 @@
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #222;
+  color: white;
+  flex-direction: column;
+}
+
+.content {
+  text-align: center;
+}
+
+#bulb {
+  background: none;         /* ✅ removes any background */
+  border: none;             /* ✅ removes any border */
+  outline: none;
+  transition: 0.3s ease;
+}
+
+#bulb.glow {
+  filter: drop-shadow(0 0 40px yellow); /* ✅ soft glow effect */
+}
+
+input[type="button"] {
+  padding: 10px 20px;
+  font-size: 25px;
+  margin: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#on {
+  border: none;
+  background-color: #00ff00;
+  color: black;
+}
+
+#off {
+  border: none;
+  background-color: red;
+  color: black;
+}
+
+input[type="button"]:active {
+  transform: scale(0.95);
+}
